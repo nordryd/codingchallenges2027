@@ -34,13 +34,13 @@ public class TotalTaskMinutesTest
 
     @ParameterizedTest
     @MethodSource("testTotalMinutesProvider")
-    public void testTotalMinutes(int expectedTotal, boolean includePaused, TaskEntry[] testTaskEntries) {
-        assertEquals(expectedTotal, TotalTaskMinutes.totalMinutes(testTaskEntries, includePaused));
+    public void testTotalMinutes(int expected, boolean includePaused, TaskEntry[] testTaskEntries) {
+        assertEquals(expected, TotalTaskMinutes.totalMinutes(testTaskEntries, includePaused));
     }
 
     @ParameterizedTest
     @MethodSource("testTotalMinutesProviderOverload")
-    public void testTotalMinutesOverload(int expectedTotal, TaskEntry[] testTaskEntries) {
-        assertEquals(expectedTotal, TotalTaskMinutes.totalMinutes(testTaskEntries));
+    public void testTotalMinutesOverload(int expected, TaskEntry[] testTaskEntries) {
+        assertEquals(expected, TotalTaskMinutes.totalMinutes(testTaskEntries));
     }
 }
